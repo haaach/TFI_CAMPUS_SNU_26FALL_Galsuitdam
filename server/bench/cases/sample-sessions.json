@@ -1,0 +1,187 @@
+{
+  "description": "별빛극단 가상 공연 테스트",
+  "context": {
+    "performanceId": "nol:00009960",
+    "pageUrl": "https://nol.yanolja.com/ticket/products/00009960"
+  },
+  "materials": [
+    {
+      "id": "html-case",
+      "status": "processed"
+    }
+  ],
+  "quotes": [
+    "별빛 무대 접근성 회차의",
+    "음성해설 수신기 사용으로 기기 소음이 발생",
+    "할 수 있습니다. 다수의 수어통역사가 무대 사이드에서 통역하거나 배우 동선에 따라 이동합니다. 접근성 회차 수어통역사 위치에 따라 대도구 또는 소품 가림이 있을 수 있으나 극의 이해에는 영향을 끼치지 않습니다.",
+    "함께 보는 날",
+    "접근성 회차 일정은 5월 7일(토) 15시, 5월 8일(일) 15시, 5월 9일(월) 19시30분입니다.",
+    "이동지원 서비스와 무대모형 터치투어 외에도 한국수어통역, 음성해설, 개방형 및 폐쇄형 한글자막해설을 제공합니다.",
+    "음성해설 수신기 사용 안내",
+    "별빛극단 홈페이지에서 접근성 회차에 한해 장애인 관객 우선예매를 진행합니다. 기간은 3월 30일(수) 14시부터 4월 4일(일) 17시까지입니다.",
+    "별빛극단의 가상 공연입니다."
+  ],
+  "facts": [
+    {
+      "id": "session-may-7",
+      "categories": [
+        "sessions"
+      ],
+      "all": [
+        "5월7일(?:\\([^)]*\\))?[^0-3월일]{0,12}(15시|오후3시)"
+      ]
+    },
+    {
+      "id": "session-may-8",
+      "categories": [
+        "sessions"
+      ],
+      "all": [
+        "5월8일(?:\\([^)]*\\))?[^0-3월일]{0,12}(15시|오후3시)"
+      ]
+    },
+    {
+      "id": "session-may-9",
+      "categories": [
+        "sessions"
+      ],
+      "all": [
+        "5월9일(?:\\([^)]*\\))?[^0-3월일]{0,12}(19시30분|19:30|오후7시30분)"
+      ]
+    },
+    {
+      "id": "service-sign",
+      "categories": [
+        "sessions"
+      ],
+      "fields": [
+        "support"
+      ],
+      "all": [
+        "수어통역"
+      ]
+    },
+    {
+      "id": "service-audio",
+      "categories": [
+        "sessions"
+      ],
+      "fields": [
+        "support"
+      ],
+      "all": [
+        "음성해설"
+      ]
+    },
+    {
+      "id": "service-open-captions",
+      "categories": [
+        "sessions"
+      ],
+      "fields": [
+        "support"
+      ],
+      "all": [
+        "개방형",
+        "한글자막"
+      ]
+    },
+    {
+      "id": "service-closed-captions",
+      "categories": [
+        "sessions"
+      ],
+      "fields": [
+        "support"
+      ],
+      "all": [
+        "폐쇄형",
+        "한글자막"
+      ]
+    },
+    {
+      "id": "service-touch-tour",
+      "categories": [
+        "sessions"
+      ],
+      "fields": [
+        "support"
+      ],
+      "all": [
+        "무대모형",
+        "터치투어"
+      ]
+    },
+    {
+      "id": "service-mobility",
+      "categories": [
+        "mobility",
+        "sessions"
+      ],
+      "fields": [
+        "support"
+      ],
+      "all": [
+        "이동지원"
+      ]
+    },
+    {
+      "id": "noise-possibility",
+      "categories": [
+        "sessions"
+      ],
+      "fields": [
+        "notice"
+      ],
+      "all": [
+        "수신기",
+        "소음",
+        "(수있|가능성|발생가능|우려)"
+      ]
+    },
+    {
+      "id": "sign-interpreter-position",
+      "categories": [
+        "sessions"
+      ],
+      "fields": [
+        "notice"
+      ],
+      "all": [
+        "수어통역사",
+        "이동",
+        "(무대사이드|무대측면|무대옆)"
+      ]
+    },
+    {
+      "id": "prop-occlusion-without-comprehension-impact",
+      "categories": [
+        "sessions"
+      ],
+      "fields": [
+        "notice"
+      ],
+      "all": [
+        "(대도구|소품)",
+        "(가[림려릴]|보이지않)",
+        "(수있|가능)",
+        "(이해.*영향.*(않|없)|이해.*지장.*없)"
+      ]
+    },
+    {
+      "id": "priority-booking-scope",
+      "categories": [
+        "application"
+      ],
+      "all": [
+        "우선예매",
+        "장애인",
+        "접근성회차",
+        "별빛극단",
+        "홈페이지",
+        "3월30일(?:\\([^)]*\\))?[^0-3월일]{0,12}(14시|오후2시)",
+        "4월4일(?:\\([^)]*\\))?[^0-3월일]{0,12}(17시|오후5시)"
+      ]
+    }
+  ]
+}

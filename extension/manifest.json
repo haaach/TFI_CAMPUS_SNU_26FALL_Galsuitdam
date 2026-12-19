@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "갈수있談",
+  "version": "0.7.23",
+  "minimum_chrome_version": "142",
+  "description": "NOL 공연 안내의 HTML과 OCR 근거를 접근성 항목별로 확인합니다.",
+  "permissions": ["sidePanel", "activeTab", "scripting"],
+  "host_permissions": ["http://127.0.0.1:8787/*", "https://nol.yanolja.com/*", "https://tickets.interpark.com/*"],
+  "background": {"service_worker": "worker.js", "type": "module"},
+  "action": {"default_title": "갈수있談 열기"},
+  "commands": {"_execute_action":{"suggested_key":{"default":"Ctrl+Shift+Y"},"description":"갈수있談 열기 / 공연 페이지로 돌아가기"}},
+  "content_scripts":[{"matches":["https://nol.yanolja.com/ticket/products/*","https://tickets.interpark.com/goods/*"],"js":["page-origin.js"],"run_at":"document_start"}],
+  "side_panel": {"default_path": "panel.html"}
+}
