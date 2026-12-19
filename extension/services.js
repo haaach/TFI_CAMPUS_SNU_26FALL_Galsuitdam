@@ -24,6 +24,7 @@ export const services=[
   ['contact','공통 문의처',/문의|연락처|콜센터|전화|\d{4}-\d{4}|\d{2,4}[-. ]\d{3,4}[-. ]\d{4}/],
   ['application','공통 신청·우선예매',/신청|접수|예약|우선\s*예매|마감/]
 ].map(([id,title,pattern])=>({id,title,pattern,section:'access'}));
+for(const item of services)if(['audio_description','large_print','braille','touch_tour','tactile_material','audio_guide','vehicle_support','access_desk','accessible_route','smart_glasses','sensory_warning','sensory_kit','wheelchair'].includes(item.id))item.pictogram=`assets/pictograms/${item.id}.png`;
 export const performanceTopics=[
   ['synopsis','작품 소개·시놉시스',/시놉시스|줄거리|작품\s*소개|공연\s*소개/],
   ['cast','출연진·제작진',/캐스팅|출연|배역|제작진|스태프|연출|안무/],['pricing','가격 및 할인 안내',/가격|할인|증빙/],

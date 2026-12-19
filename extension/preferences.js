@@ -12,7 +12,7 @@ const definitions=[
  ['touch_tour','터치 투어'],['tactile_material','촉각 자료'],['sensory_map_bright','감각지도(밝은)'],
  ['sensory_map_dark','감각지도(어두운)'],['sessions','접근성 회차'],['contact','문의처']
 ];
-export const preferenceOptions=definitions.map(([id,title])=>({id,title}));
+export const preferenceOptions=definitions.map(([id,title])=>({id,title,...(!['sessions','contact'].includes(id)?{pictogram:'assets/pictograms/'+id+'.png'}:{})}));
 const known=new Set(preferenceOptions.map(t=>t.id)),key='a11y-preferences-v1';
 export const normalizeSelection=ids=>Array.isArray(ids)?[...new Set(ids.filter(id=>known.has(id)))]:[];
 export function readPreferences(storage){try{const data=JSON.parse(storage.getItem(key));return data?.version===1&&Array.isArray(data.topics)?normalizeSelection(data.topics):null;}catch{return null;}}

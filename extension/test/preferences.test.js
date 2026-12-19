@@ -1,9 +1,9 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {preferenceOptions,normalizeSelection,readPreferences,writePreferences,preferredCards} from '../preferences.js';
-test('21개 항목은 고유하며 외부 PNG 없이 표시한다',()=>{
+test('21개 항목은 고유하며 기존 아이콘 두 개와 픽토그램 19개를 제공한다',()=>{
  assert.equal(preferenceOptions.length,21);assert.equal(new Set(preferenceOptions.map(o=>o.id)).size,21);
- assert.equal(preferenceOptions.filter(o=>o.pictogram).length,0);
+ assert.equal(preferenceOptions.filter(o=>o.pictogram).length,19);
 });
 test('선택 순서를 저장·복원하고 알 수 없는 항목과 중복을 제거한다',()=>{
  const values=new Map(),storage={setItem:(k,v)=>values.set(k,v),getItem:k=>values.get(k)};

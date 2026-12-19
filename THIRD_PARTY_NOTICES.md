@@ -1,6 +1,8 @@
 # 외부 리소스 및 의존성
 
-확장 프로그램은 시스템 글꼴과 extension/icons.js의 SVG 경로를 사용한다. 폰트 파일, 스토어 로고, 외부 픽토그램 원본은 포함하지 않는다. 기존 디자인 참고 자료는 [한국장애인문화예술원 문화시설 접근성 픽토그램 안내](https://kdac.or.kr/board/read?boardManagementNo=23&boardNo=4312)에서 확인할 수 있다.
+확장 프로그램은 시스템 글꼴과 `extension/icons.js`의 SVG 아이콘을 사용한다. 스토어 로고는 갈수있談 프로젝트의 `extension/assets/store-icon-128.png`이다. 폰트 파일은 배포하지 않는다.
+
+접근성 픽토그램 PNG 22종은 한국장애인문화예술원의 [문화시설 접근성 픽토그램 그래픽 심볼 가이드](https://kdac.or.kr/board/read?boardManagementNo=23&boardNo=4312&level=1&menuNo=3&page=3&searchCategory=&searchType=&searchWord=)에서 가져왔다. `extension/assets/pictograms/`에 원본 PNG를 보관하며 화면에서 CSS로 표시 크기와 색상을 조절한다. 항목 이름은 텍스트로 제공하고 스크린리더에서 장식 이미지의 중복 낭독을 방지한다.
 
 공연 정보 연동 대상은 NOL이며 이미지 인식에는 NAVER CLOVA OCR, 요약과 검토에는 OpenAI API를 사용한다. 브라우저 검증 스크립트는 별도 설치하는 [Playwright](https://github.com/microsoft/playwright)와 Chrome을 사용한다.
 
