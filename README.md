@@ -15,10 +15,8 @@
 </p>
 
 ## 프로젝트 개요
-
 ### 문제 상황
 <img src="docs/images/divider.svg" width="100%" height="1" alt="">
-
 시각장애인 관람객이 문화예술 콘텐츠를 관람하려고 할 때, 정보를 찾는 단계에서부터 벽을 마주합니다.
 
 - 접근성 정보를 확인하는 곳과 예매하는 곳이 달라 사이트 이동 필요
@@ -32,7 +30,6 @@
 
 ### 서비스 목표
 <img src="docs/images/divider.svg" width="100%" height="1" alt="">
-
 > **갈수있담**은 **공연정보 페이지 옆에서 바로 확인하는 접근성 정보 정리 요약 사이드패널**입니다.
 
 갈수있담은 접근성 정보를 찾는 과정에서 다음 두 가지를 해결하고자 합니다.
@@ -61,7 +58,6 @@
 
 ### 기대 효과
 <img src="docs/images/divider.svg" width="100%" height="1" alt="">
-
 1. 필요 정보 탐색 시간 단축
 2. 혼자 훑어볼 때 놓친 정보까지 확인 가능
 
@@ -72,7 +68,6 @@
 <a name="예시-화면"></a>
 
 ## 주요 기능
-
 ### 1. 공연 페이지에서 실행 & 개인 맞춤 설정
 
 
@@ -85,6 +80,7 @@
   <a href="docs/images/preferences.jpg"><img src="docs/images/preferences.jpg" width="42%" alt="맞춤 설정에서 필요한 접근성 항목을 검색하고 선택하는 화면"></a>
   <a href="docs/images/priorities.jpg"><img src="docs/images/priorities.jpg" width="42%" alt="안내 보행 지원을 1순위로 지정하고 위아래 버튼으로 순서를 조절하는 화면"></a>
 </p>
+
 
 ### 2. 정보 수집·분석
 
@@ -99,6 +95,7 @@
   <a href="docs/images/image-text.jpg"><img src="docs/images/image-text.jpg" width="32%" alt="이미지 속 텍스트 탭에서 공연 안내 이미지의 제목과 기간, 장소를 읽는 화면"></a>
 </p>
 
+
 ### 3. 필요 시 원문 확인
 
 
@@ -108,6 +105,7 @@
 <p align="center">
   <a href="docs/images/source-highlight.jpg"><img src="docs/images/source-highlight.jpg" width="100%" alt="오른쪽 패널에서 음성해설의 원문 보기·듣기를 선택하자 왼쪽 NOL 공지의 해당 문장이 강조된 화면"></a>
 </p>
+
 
 ### 4. 고대비, 글자 크기 조절 모드
 
@@ -120,7 +118,6 @@
 </p>
 
 ## 기술 스택
-
 | 구분 | 사용 기술 | 역할 |
 | --- | --- | --- |
 | **Frontend** | JavaScript · HTML · CSS · Chrome Extensions Manifest V3 · Side Panel API | 공연 페이지의 안내를 수집하고, 키보드와 스크린리더로 탐색할 수 있는 사이드패널을 표시합니다. |
@@ -131,7 +128,6 @@
 | **Test** | Node.js Test Runner · Vitest · Playwright | 확장 프로그램과 서버의 동작, 브라우저 화면과 키보드 탐색을 검사합니다. |
 
 ## 프로젝트 구조
-
 ```mermaid
 flowchart TD
     A["NOL 공연 상세페이지"] --> B["Chrome 확장 프로그램"]
@@ -172,7 +168,6 @@ galsuitdam/
 </details>
 
 ## 설치 및 실행 방법
-
 **[네이버 MYBOX에서 갈수있담 다운로드 (ZIP)](https://naver.me/FDcPTaEM)**
 
 PC 또는 Mac의 **Chrome 142 이상**에서 사용할 수 있습니다. 배포본은 공용 분석 서버에 연결되므로 인터넷 연결이 필요합니다.
