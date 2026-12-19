@@ -18,7 +18,7 @@
 
 ### 문제 상황
 
----
+<img src="docs/images/divider.svg" width="100%" height="1" alt="">
 
 시각장애인 관람객이 문화예술 콘텐츠를 관람하려고 할 때, 정보를 찾는 단계에서부터 벽을 마주합니다.
 
@@ -29,11 +29,11 @@
 이러한 장벽으로 시각장애인 관람객은 **접근성 지원이 없는 건지, 내가 못 찾는 건지** 스스로 판단하기가 어렵습니다.<br>
 이로 인해 결국 공연 예매를 포기하기도 합니다.
 
----
+<img src="docs/images/divider.svg" width="100%" height="1" alt="">
 
 ### 서비스 목표
 
----
+<img src="docs/images/divider.svg" width="100%" height="1" alt="">
 
 > **갈수있담**은 **공연정보 페이지 옆에서 바로 확인하는 접근성 정보 정리 요약 사이드패널**입니다.
 
@@ -61,58 +61,68 @@
   </tr>
 </table>
 
----
+<img src="docs/images/divider.svg" width="100%" height="1" alt="">
 
 ### 기대 효과
 
----
+<img src="docs/images/divider.svg" width="100%" height="1" alt="">
 
 1. 필요 정보 탐색 시간 단축
 2. 혼자 훑어볼 때 놓친 정보까지 확인 가능
 
 > **갈수있담**은 모든 관람 장벽을 한 번에 없애기보다, '갈 수 있는 공연일까'를 판단하는 정보 탐색 단계부터 개선하여 문화예술 관람에서의 배리어컨셔스를 지향합니다.
 
----
+<img src="docs/images/divider.svg" width="100%" height="1" alt="">
 
 <a name="예시-화면"></a>
 
 ## 주요 기능
 
-<p align="center">
-  <img src="docs/images/priority.png" width="42%" alt="선택한 접근성 정보 항목의 우선 순위 설정">
-  <img src="docs/images/guided-walk.png" width="42%" alt="안내 보행 지원 요약과 원문 보기·듣기 버튼">
-</p>
-
 ### 1. 공연 페이지에서 실행 & 개인 맞춤 설정
 
----
 
 - 단축키(사용자 설정 가능)로 확장 프로그램 실행
 - 스크린리더 기능으로 확장 프로그램 사용 가능
 - 자신에게 필요한 접근성 정보 항목 선택
 - 선택한 접근성 정보 항목의 우선 순위 설정
 
+<p align="center">
+  <a href="docs/images/preferences.jpg"><img src="docs/images/preferences.jpg" width="42%" alt="맞춤 설정에서 필요한 접근성 항목을 검색하고 선택하는 화면"></a>
+  <a href="docs/images/priorities.jpg"><img src="docs/images/priorities.jpg" width="42%" alt="안내 보행 지원을 1순위로 지정하고 위아래 버튼으로 순서를 조절하는 화면"></a>
+</p>
+
 ### 2. 정보 수집·분석
 
----
 
 - 공연 상세 페이지의 글과 이미지 정보를 자동으로 수집·분석
 - 선택한 접근성 정보 항목의 순서대로 요약된 정보 제공
 - 공연 상세정보(시놉시스, 출연진 등), 이미지 속 텍스트 원문도 확인 가능
 
+<p align="center">
+  <a href="docs/images/accessibility.jpg"><img src="docs/images/accessibility.jpg" width="32%" alt="접근성 정보 탭에서 안내 보행 지원과 음성해설 등 확인된 항목을 탐색하는 화면"></a>
+  <a href="docs/images/performance.jpg"><img src="docs/images/performance.jpg" width="32%" alt="공연 상세정보 탭에서 가격, 관람 연령, 오시는 길 등 항목을 선택하는 화면"></a>
+  <a href="docs/images/image-text.jpg"><img src="docs/images/image-text.jpg" width="32%" alt="이미지 속 텍스트 탭에서 공연 안내 이미지의 제목과 기간, 장소를 읽는 화면"></a>
+</p>
+
 ### 3. 필요 시 원문 확인
 
----
 
 - '원문 보기/듣기' 버튼을 눌러 원문으로 이동
 - 원문 근거가 강조되고, 스크린리더로 청취 가능
 
+<p align="center">
+  <a href="docs/images/source-highlight.jpg"><img src="docs/images/source-highlight.jpg" width="100%" alt="오른쪽 패널에서 음성해설의 원문 보기·듣기를 선택하자 왼쪽 NOL 공지의 해당 문장이 강조된 화면"></a>
+</p>
+
 ### 4. 고대비, 글자 크기 조절 모드
 
----
 
 - 고대비 on/off 가능
 - 글자 크기 맞춤 조절 가능
+
+<p align="center">
+  <a href="docs/images/high-contrast.png"><img src="docs/images/high-contrast.png" width="78%" alt="NOL 공연 페이지 옆에서 고대비를 켜고 글자 크기를 150%로 확대한 화면"></a>
+</p>
 
 ## 기술 스택
 
@@ -176,7 +186,7 @@ PC 또는 Mac의 **Chrome 142 이상**에서 사용할 수 있습니다. 배포�
 
 ### 1. 배포 파일 다운로드 및 압축 해제
 
----
+<img src="docs/images/divider.svg" width="100%" height="1" alt="">
 
 1. 위 링크에서 `galsuitdam-1.0.zip`을 다운로드합니다.
 2. 계속 사용할 폴더에 압축을 풉니다. 예를 들어 문서 폴더 안에 `galsuitdam` 폴더를 만들어 사용할 수 있습니다.
@@ -184,7 +194,7 @@ PC 또는 Mac의 **Chrome 142 이상**에서 사용할 수 있습니다. 배포�
 
 ### 2. Chrome에 확장 프로그램 추가
 
----
+<img src="docs/images/divider.svg" width="100%" height="1" alt="">
 
 1. Chrome 주소창에 `chrome://extensions/`를 입력하고 Enter를 누릅니다.
 2. **개발자 모드**를 켭니다.
@@ -196,7 +206,7 @@ PC 또는 Mac의 **Chrome 142 이상**에서 사용할 수 있습니다. 배포�
 
 ### 3. 공연 페이지에서 실행
 
----
+<img src="docs/images/divider.svg" width="100%" height="1" alt="">
 
 1. NOL에서 확인하고 싶은 공연의 **상세페이지**를 엽니다. 설치 전에 열어 둔 페이지라면 새로고침합니다.
 2. Chrome 툴바의 **확장 프로그램** 메뉴에서 **갈수있談**을 선택합니다. Windows에서는 기본 단축키 `Ctrl + Shift + Y`로도 열 수 있습니다.
@@ -213,7 +223,7 @@ PC 또는 Mac의 **Chrome 142 이상**에서 사용할 수 있습니다. 배포�
 
 ### 많이다른 대학생들
 
----
+<img src="docs/images/divider.svg" width="100%" height="1" alt="">
 
 | 이름 | 역할 |
 | :---: | :--- |
@@ -225,13 +235,13 @@ PC 또는 Mac의 **Chrome 142 이상**에서 사용할 수 있습니다. 배포�
 
 ### Fellow
 
----
+<img src="docs/images/divider.svg" width="100%" height="1" alt="">
 
 - 조금다른 주식회사 이충현 대표님
 
 ### Mentor
 
----
+<img src="docs/images/divider.svg" width="100%" height="1" alt="">
 
 - 카카오 이재욱 멘토님 (카카오모빌리티 택시개발팀 / 백엔드 개발자)
 - 카카오 염수연 멘토님 (카카오 AI서비스디자인팀 / 프로덕트 디자이너)
