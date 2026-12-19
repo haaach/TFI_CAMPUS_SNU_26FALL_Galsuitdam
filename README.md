@@ -4,7 +4,7 @@
 
 서울대학교 테크포임팩트 캠퍼스 · 많이다른대학생들 × 조금다른 주식회사
 
-[서비스 소개 영상 보기 (YouTube)](https://youtu.be/8OFs43ZUOJ4) · [발표자료 공개용 요약 (PDF, 5쪽)](docs/galsuitdam-brief.pdf)
+[서비스 소개 영상 보기 (YouTube)](https://youtu.be/8OFs43ZUOJ4) · [발표자료 원본 (PDF, 19쪽)](docs/테크포임팩트_많이다른대학생들_갈수있담.pdf)
 
 [예시 화면](#예시-화면) · [로컬 데모](#로컬-데모) · [설치와 실행](#설치와-실행) · [개발 및 검증 가이드](docs/testing.md)
 
